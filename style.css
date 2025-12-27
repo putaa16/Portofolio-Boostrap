@@ -1,0 +1,106 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Gaya untuk Jumbotron */
+.jumbotron h1
+{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 20px;
+}
+.jumbotron p
+{
+    margin-bottom: 5rem;
+}
+.bg-dark{
+    background-color: #0da1fdff !important;
+}
+.navbar{
+    background: rgba(2, 133, 255, 0.774);
+}
+
+.rounded-circle{
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #fdfdffff;
+}
+.rounded-circle.imgthumbnail{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    width: 200px;
+    height: 200px;
+    margin-top: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #606466ff;
+    transition: transform 0.5s ease;
+    animation: float 3s ease-in-out infinite;
+}
+
+    .rounded-circle.imgthumbnail:hover {
+     transform: scale(1.05);
+    }
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-8px);
+        }
+    }
+/* Gaya untuk Section About */
+#about p{
+    text-align: justify;
+    text-justify: inter-word;
+    line-height: 1.6;
+}
+/* Gaya untuk Section Projects */
+#projects .col-md-4  {
+    display: flex;
+}
+#projects .card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+#projects .card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+#projects .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card {
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+/* Atur ukuran Section-Section */
+#home{
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+}
+
+#projects{
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+}
+#about{
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+}
+#contact{
+    padding-top: 3rem;
+    padding-bottom: 0;
+}
